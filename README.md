@@ -347,3 +347,4 @@ The project uses https://github.com/google-github-actions/release-please-action 
 [npm-downloads-href]: https://npmjs.com/package/typescript-language-server
 [discord-src]: https://img.shields.io/discord/873659987413573634?style=flat-square
 [discord-href]: https://discord.gg/AC7Vs6hwFa
+# typescript-language-server
